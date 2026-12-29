@@ -1,7 +1,7 @@
 {
   "type": "module",
   "name": "uxiu-template-default",
-  "version": "3.0.1",
+  "version": "3.0.2",
   "description": "默认模板",
   "main": "./dist/index.js",
   "scripts": {
@@ -35,7 +35,7 @@
     "@koa/send": "^6.0.0",
     "koa": "^3.2.1",
     "mime": "^4.1.0",
-    "uxiu": "^0.22.2"
+    "uxiu": "^0.23.0-beta.3"
   },
   "devDependencies": {
     "@types/koa": "^3.0.3",
